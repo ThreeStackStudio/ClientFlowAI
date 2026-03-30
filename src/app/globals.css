@@ -1,0 +1,67 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 33% 99%;
+  --foreground: 223 33% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 223 33% 12%;
+  --primary: 214 43% 49%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 38% 95%;
+  --secondary-foreground: 223 28% 16%;
+  --muted: 210 22% 95%;
+  --muted-foreground: 219 12% 46%;
+  --accent: 181 39% 57%;
+  --accent-foreground: 0 0% 100%;
+  --border: 214 23% 89%;
+  --input: 214 23% 89%;
+  --ring: 181 39% 57%;
+  --radius: 0.85rem;
+}
+
+.dark {
+  --background: 212 52% 21%;
+  --foreground: 220 16% 95%;
+  --card: 213 48% 25%;
+  --card-foreground: 220 16% 95%;
+  --primary: 214 46% 58%;
+  --primary-foreground: 210 47% 12%;
+  --secondary: 214 34% 30%;
+  --secondary-foreground: 220 16% 95%;
+  --muted: 214 30% 29%;
+  --muted-foreground: 206 20% 78%;
+  --accent: 181 44% 60%;
+  --accent-foreground: 210 47% 12%;
+  --border: 207 42% 42%;
+  --input: 207 42% 42%;
+  --ring: 181 44% 60%;
+}
+
+* {
+  @apply border-border;
+}
+
+body {
+  @apply bg-background text-foreground antialiased;
+  font-family: "Sora", "Manrope", "Segoe UI", sans-serif;
+  background-color: #061a3a;
+  background-image:
+    linear-gradient(to right, rgba(125, 211, 252, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(125, 211, 252, 0.06) 1px, transparent 1px),
+    radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.15), transparent 30%),
+    radial-gradient(circle at 85% 10%, rgba(45, 212, 191, 0.14), transparent 28%),
+    linear-gradient(180deg, #071a3f 0%, #08204a 45%, #0a2c60 100%);
+  background-size: 44px 44px, 44px 44px, auto, auto, auto;
+  background-position: 0 0, 0 0, center, center, center;
+}
+
+.glass {
+  backdrop-filter: blur(8px);
+  background: hsl(var(--card) / 0.56);
+}
+
+.section-container {
+  @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+}
